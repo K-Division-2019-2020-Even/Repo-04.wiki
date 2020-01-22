@@ -1,6 +1,8 @@
 ENGINEERING EXPLORATION
 TEAM NO 4 
-1) VITTAL.            USN 01fe19bcs108
-2) SUMANTH.           USN 01fe19bcs108
-3) SAGAR.             USN 01fe19bcs108
-4) SHREYAS.           USN 01fe19bcs108
+|Sl.no| Name | USN |
+| ----- | ------ | ----- |
+|1)|  VITTAL.  |    01fe19bcs108 |
+|2)|  SUMANTH. |   01fe19bcs108  |
+|3)|  SAGAR.   |   01fe19bcs108  |
+|4)|  SHREYAS. |   01fe19bcs108  |
