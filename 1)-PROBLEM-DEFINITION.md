@@ -17,10 +17,10 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 # 1.2 Basic Survey and requirements.
 |Sl.no| Observation from surveys| Requirements|
 | ---- | -------------------- | ---------- |
-| | | | 
-| | | |
-| | | |
-| | | | 
+|1|materials to be used  |materials should be non-toxic and light weight | 
+|2| cost| bot should be affordable |
+|3 |quality|should be durable and long lasting |
+|4 |maintainance|should be easily cleanable | 
 # 1.3 Identifying Client's Objectives.
 | Sl.no | Objective |
 | ----- |--------|
