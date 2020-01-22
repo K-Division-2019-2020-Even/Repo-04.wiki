@@ -30,7 +30,7 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 |4|trendy and aestathic |
 |5|user friendly |
 
-**_Problem definition version 1.1_:-** Design a semi-automatic floor cleaning machine , which is (based on objectives)
+**_Problem definition version 1.1_:-** Design a semi-automatic floor cleaning machine , which is user friendly ,light weight ,portable,rechargable.And it should be attractive and aesthetic.
 # 1.4 Identify constraints.
 | Sl.no | constraints |
 | ----- | ----------- |
@@ -41,7 +41,8 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 |5|should be within a size of 1ft*1ft|
 
 
-**_Problem definition version 1.2 :-_** Design a semi-automatic floor cleaning machine ,(based on constraints)
+**_Problem definition version 1.2 :-_** Design a semi-automatic floor cleaning machine , which is user friendly ,light weight ,portable,rechargable.And it should be attractive and aesthetic.It should work for 3 hours and it should be completed within 3months. And it should clean min of 5ft*5ft and should be noiseless. It should not exceed a budget of Rs.3000/-.
+
 # 1.5 Establish Functions
 | Sl.no | Functions |
 | ----- | ------ |
