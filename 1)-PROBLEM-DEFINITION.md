@@ -3,4 +3,4 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 
 # 1.1 Question and answer
 ||sl||cont||ob||
-|---|----|---|
+||---||---||---||
