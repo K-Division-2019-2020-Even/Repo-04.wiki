@@ -32,6 +32,9 @@ techniques are used to clean the different types of surfaces. [1]
 Handheld floor cleaning machine are popular bot because of their simple design and its use since this machine is semi-automated only its front part is working and the direction in which we want to use is left on user.These are in application because of their long life and convinience. It is simple with one end cleaning apparatus and other end handle
 .  [2] 
 ![Fig.1 Hand held floor cleaning machine](https://imgaz.staticbg.com/thumb/large/oaupload/ser1/banggood/images/A3/8C/db0a4573-3136-42c1-ae71-a40b54066de9.jpg)
+
+
+                                       fig 1. hand held floor cleaning machine
 ###  Components
 1. Control Handle:-
 
