@@ -144,41 +144,41 @@ The following parts and tools are required for building this project:
 
 ### Parts:
 
-2x 100rpm Geared motors
-2x Wheels for motors
-2x 75rpm Plastic geared motors w/ wheels
-1x Arduino UNO
-1x HC-05/06 bluetooth module
-1x L293D motor driver board
-1x Standard servo motor (180 degree rotation)
-1x 12V Sealed lead acid rechargeable battery
-1x 12V Water pump
-2x TIP31C/TIP122 NPN power transistors
-2x Old CDs
-A paint roller w/ shaft
-Wiping cloth/ napkin/ old rags
-A needle and thread
-Vinyl tubing
-Rainbow wire
-Male-male/ female-female/ male-female jumper wires
-Male/female headers
-Perforated board
-Nuts and Screws
-Plywood base
-Paint roller w/ shaft
-A 600ml plastic bottle
+1.2x 100rpm Geared motors
+2.2x Wheels for motors
+3.2x 75rpm Plastic geared motors w/ wheels
+4.1x Arduino UNO
+5.1x HC-05/06 bluetooth module
+6.1x L293D motor driver board
+7.1x Standard servo motor (180 degree rotation)
+8.1x 12V Sealed lead acid rechargeable battery
+9.1x 12V Water pump
+10.2x TIP31C/TIP122 NPN power transistors
+11.2x Old CDs
+12.A paint roller w/ shaft
+13.Wiping cloth/ napkin/ old rags
+14.A needle and thread
+15.Vinyl tubing
+16.Rainbow wire
+17.Male-male/ female-female/ male-female jumper wires
+18.Male/female headers
+19.Perforated board
+20.Nuts and Screws
+21.Plywood base
+22.Paint roller w/ shaft
+23.A 600ml plastic bottle
 
 ### Tools:
 
-Soldering iron w/ solder
-Hot glue gun w/ glue sticks
-Drill
-Rotatory tool
-Pliers
-Wire cutter/stripper
-Paper cutter
-Tape
-Safety equipment while working
+1.Soldering iron w/ solder
+2.Hot glue gun w/ glue sticks
+3.Drill
+4.Rotatory tool
+5.Pliers
+6.Wire cutter/stripper
+7.Paper cutter
+8.Tape
+9.Safety equipment while working
 
 ![](https://cdn.instructables.com/FR8/KIKX/J20P4K49/FR8KIKXJ20P4K49.LARGE.jpg?auto=webp&frame=1&crop=3:2&width=900&height=1024&fit=bounds)
  ###  Step 2: Get the Base Ready
