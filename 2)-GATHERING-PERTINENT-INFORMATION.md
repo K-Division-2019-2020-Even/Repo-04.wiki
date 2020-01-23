@@ -121,7 +121,7 @@ Through remote it makes us more comfortable in using it.
 This part of the machine is very useful enough to hold all the dust and waste materials and it contains a container to hold the waste and makes easy to dump it.
 
 
-# DIY PROJECTS
+##  DIY PROJECTS
 
 ![diy](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(14).png)
 
@@ -175,12 +175,12 @@ Paper cutter
 Tape
 Safety equipment while working
 
-Step 2: Get the Base Ready
+ ###  Step 2: Get the Base Ready
 The first step is to prepare the base on which the parts will be placed. For this, first get a piece of plywood cut, measuring 12x9 inches. The base wasn't looking great at all, so to make it look a bit attractive, I painted it in white and orange stripes with black at the borders with acrylic paints.
 
 After this, drill two holes each at the back for both the motor clamps. Make proper measurements such that both should be parallel to each other. Fix them in place using some screws then attach the motors to the clamps.
 
-Step 3: Make the Floor Moppers and Attach Them to the Base
+### Step 3: Make the Floor Moppers and Attach Them to the Base
 First mark a circle on the cloth which should be bigger than the CD. Cut it using a pair of scissors.
 
 Take a needle and thread and start sewing and making folds to the cloth in such a way that it surrounds the entire CD. (something I am very bad at)
@@ -196,7 +196,7 @@ Attach wheels to both the plastic geared motors. Hot glue the wheels to the CDs.
 The moppers have to be placed in the front. Hot glue the motors in such a way that the cloth stays away from each other and the motors are at an equal distance from the sides. Make sure the cloth properly touches the floor
 
 
-Step 4: The Water Supply Mechanism
+### Step 4: The Water Supply Mechanism
 
 This consists of a 12V water pump which carries the water from the reservoir and spills it near the mops on the floor. First mark, drill and fix your pump in place.
 
@@ -205,7 +205,7 @@ Take a 600ml empty plastic bottle and cut it into half using a paper cutter. Use
 Take two pieces of rubber tubing. One will be connected to the inlet of pump to take water from the reservoir from the pump and the second one will be used to take water from the pump to the floor. Adding straws to the outlet will be done later.
 
 The pump can be switched on/off via your smartphone just like other control
-Step 5: Roller Mechanism
+### Step 5: Roller Mechanism
 
 The purpose of roller here is to stick small dust particles to itself. It will not be needed everytime the robot is moving so I decided to make a simple mechanism which can lift it up or down via a servo motor.
 
@@ -214,13 +214,13 @@ First you need to drill a hole on the servo attachment. Drill another hole of al
 The motor will have to be placed at a height so the roller touches the floor and can be lifted easily. Use two 7x2.5 centimetres wooden pieces and hot glue the servo to their top.
 
 
-Step 6: Solder the Circuits
+### Step 6: Solder the Circuits
 
 For the mop geared motors and the water pump to be controlled via arduino, there has to be an external circuit as both of them need 12V to run but arduino can only provide a 5V output. I used TIP122 NPN power transistors and soldered them on to a piece of perfboard. The circuit is simple and is provided above.
 
 Also, I soldered some male and female headers to make +5V and Gnd power rails as these pins are limited on the arduino and we need plenty of them for each component to be connected. Follow the pictures above and solder two rails, one for each +5V and Gnd.
 
-Step 7: Connections
+### Step 7: Connections
 
 Now this is always the typical part. You have to be accurate. For making it a bit easier, I always use jumper wires which can be swapped or removed any time.
 
@@ -255,13 +255,13 @@ Vcc ---- +5V on Arduino
 Gnd ---- Gnd on Arduino
 Signal ---- D3 on Arduino
 
-Step 8: Finishing
+### Step 8: Finishing
 
 Keep all the circuit boards, wires, tubings in place with hot glue. It should look neat, the wires shouldn't entangle and the connections shouldn't break, which can be irritating.
 
 Next, take two straws and cut them about 7cm in length. Crush and squeeze one end of both into the outlet pipe of the water pump. Bend both of them in opposite directions and glue them in place such that water flows from both the straws and falls just a little ahead of the rotating mop (look at the pictures). Don't forget to put some tape where the straws are connected so the water doesn't leak.
 
-Step 9: Upload the Code.
+### Step 9: Upload the Code.
 
 Remove the Rx and Tx cables from arduino before uploading!
 
