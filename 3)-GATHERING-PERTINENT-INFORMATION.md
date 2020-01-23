@@ -144,41 +144,73 @@ The following parts and tools are required for building this project:
 
 ### Parts:
 
-1.2x 100rpm Geared motors
-2.2x Wheels for motors
-3.2x 75rpm Plastic geared motors w/ wheels
-4.1x Arduino UNO
-5.1x HC-05/06 bluetooth module
-6.1x L293D motor driver board
-7.1x Standard servo motor (180 degree rotation)
-8.1x 12V Sealed lead acid rechargeable battery
-9.1x 12V Water pump
-10.2x TIP31C/TIP122 NPN power transistors
-11.2x Old CDs
-12.A paint roller w/ shaft
-13.Wiping cloth/ napkin/ old rags
-14.A needle and thread
-15.Vinyl tubing
-16.Rainbow wire
-17.Male-male/ female-female/ male-female jumper wires
-18.Male/female headers
-19.Perforated board
-20.Nuts and Screws
-21.Plywood base
-22.Paint roller w/ shaft
-23.A 600ml plastic bottle
+1) 2x 100rpm Geared motors
+
+2) 2x Wheels for motors
+
+3) 2x 75rpm Plastic geared motors w/ wheels
+
+4) 1x Arduino UNO
+
+5) 1x HC-05/06 bluetooth module
+
+6) 1x L293D motor driver board
+
+7) 1x Standard servo motor (180 degree rotation)
+
+8) 1x 12V Sealed lead acid rechargeable battery
+
+9) 1x 12V Water pump
+
+10) 2x TIP31C/TIP122 NPN power transistors
+
+11) 2x Old CDs
+
+12) A paint roller w/ shaft
+
+13) Wiping cloth/ napkin/ old rags
+
+14) A needle and thread
+
+15) Vinyl tubing
+
+16) Rainbow wire
+
+17) Male-male/ female-female/ male-female jumper wires
+
+18) Male/female headers
+
+19) Perforated board
+
+20) Nuts and Screws
+
+21) Plywood base
+
+22) Paint roller w/ shaft
+
+23) A 600ml plastic bottle
 
 ### Tools:
 
+
 1.Soldering iron w/ solder
+
 2.Hot glue gun w/ glue sticks
+
 3.Drill
+
 4.Rotatory tool
+
 5.Pliers
+
 6.Wire cutter/stripper
+
 7.Paper cutter
+
 8.Tape
+
 9.Safety equipment while working
+
 
 ![](https://cdn.instructables.com/FR8/KIKX/J20P4K49/FR8KIKXJ20P4K49.LARGE.jpg?auto=webp&frame=1&crop=3:2&width=900&height=1024&fit=bounds)
  ###  Step 2: Get the Base Ready
@@ -244,18 +276,28 @@ Before that, drill some holes and fix your arduino in place using some screws.
 Start by connecting the geared motors to the driver board. Solder some wire to the motor terminals and then connect them to the screw terminals of the driver circuit. The rest of the pins have to be connecting as per the following:
 
 Signal 1 ---- D6 on Arduino
+
 Signal 2 ---- D9 on Arduino
+
 Signal 3 ---- D10 on Arduino
+
 Signal 4 ---- D11 on Arduino
+
 +5V ---- +5V on Arduino
+
 Gnd ---- Gnd on Arduino
+
 +12V (motors will move at this voltage) ---- to be connected to battery later
 Next comes the bluetooth module. Connections are:
 
 Vcc ---- +5V on Arduino
+
 Gnd ---- Gnd on Arduino
+
 Rx ---- Tx on Arduino
+
 Tx ---- Rx on Arduino
+
 Add a voltage divider to signal pins if you're afraid that the signal pins on arduino might burn.
 
 The two mop motors have to be connected in parallel such that the left one runs anticlockwise and the right one turns clockwise when seen from the front. Use heat shrink tubes to keep the connections safe. Solder the motor wires to the transistor circuit as per the schematic given above. Similarly connect the water pump wires as well.
@@ -267,7 +309,9 @@ Connect the base of transistor two, controlling the mops to D5 on arduino and tr
 What remains now is the servo motor. The connections are:
 
 Vcc ---- +5V on Arduino
+
 Gnd ---- Gnd on Arduino
+
 Signal ---- D3 on Arduino
 
 ### Step 8: Finishing
