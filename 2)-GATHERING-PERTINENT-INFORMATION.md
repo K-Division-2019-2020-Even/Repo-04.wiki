@@ -212,3 +212,61 @@ The purpose of roller here is to stick small dust particles to itself. It will n
 First you need to drill a hole on the servo attachment. Drill another hole of almost same size on the roller handle as well. Use a screw to tighten the attachment and the roller.
 
 The motor will have to be placed at a height so the roller touches the floor and can be lifted easily. Use two 7x2.5 centimetres wooden pieces and hot glue the servo to their top.
+
+
+Step 6: Solder the Circuits
+
+For the mop geared motors and the water pump to be controlled via arduino, there has to be an external circuit as both of them need 12V to run but arduino can only provide a 5V output. I used TIP122 NPN power transistors and soldered them on to a piece of perfboard. The circuit is simple and is provided above.
+
+Also, I soldered some male and female headers to make +5V and Gnd power rails as these pins are limited on the arduino and we need plenty of them for each component to be connected. Follow the pictures above and solder two rails, one for each +5V and Gnd.
+
+Step 7: Connections
+
+Now this is always the typical part. You have to be accurate. For making it a bit easier, I always use jumper wires which can be swapped or removed any time.
+
+Before that, drill some holes and fix your arduino in place using some screws.
+
+Start by connecting the geared motors to the driver board. Solder some wire to the motor terminals and then connect them to the screw terminals of the driver circuit. The rest of the pins have to be connecting as per the following:
+
+Signal 1 ---- D6 on Arduino
+Signal 2 ---- D9 on Arduino
+Signal 3 ---- D10 on Arduino
+Signal 4 ---- D11 on Arduino
++5V ---- +5V on Arduino
+Gnd ---- Gnd on Arduino
++12V (motors will move at this voltage) ---- to be connected to battery later
+Next comes the bluetooth module. Connections are:
+
+Vcc ---- +5V on Arduino
+Gnd ---- Gnd on Arduino
+Rx ---- Tx on Arduino
+Tx ---- Rx on Arduino
+Add a voltage divider to signal pins if you're afraid that the signal pins on arduino might burn.
+
+The two mop motors have to be connected in parallel such that the left one runs anticlockwise and the right one turns clockwise when seen from the front. Use heat shrink tubes to keep the connections safe. Solder the motor wires to the transistor circuit as per the schematic given above. Similarly connect the water pump wires as well.
+
+We will be supplying the 12V from the battery directly to the transistor circuit and then this 12V will go to the Vcc of arduino and the motor driver circuit.
+
+Connect the base of transistor two, controlling the mops to D5 on arduino and transistor one, controlling the pump to D4 on arduino. The common ground wire from all the motors has to be connected to the Gnd on arduino.
+
+What remains now is the servo motor. The connections are:
+
+Vcc ---- +5V on Arduino
+Gnd ---- Gnd on Arduino
+Signal ---- D3 on Arduino
+
+Step 8: Finishing
+
+Keep all the circuit boards, wires, tubings in place with hot glue. It should look neat, the wires shouldn't entangle and the connections shouldn't break, which can be irritating.
+
+Next, take two straws and cut them about 7cm in length. Crush and squeeze one end of both into the outlet pipe of the water pump. Bend both of them in opposite directions and glue them in place such that water flows from both the straws and falls just a little ahead of the rotating mop (look at the pictures). Don't forget to put some tape where the straws are connected so the water doesn't leak.
+
+Step 9: Upload the Code.
+
+Remove the Rx and Tx cables from arduino before uploading!
+
+Connect the board to a pc and program it with the code given below. You can make necessary changes.
+
+Make sure you set the correct COM port and Board under Tools.
+
+After it's done, replace the Rx and Tx wires. You'll need to remove them everytime you upload the code.
