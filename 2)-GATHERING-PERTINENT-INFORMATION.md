@@ -122,3 +122,56 @@ This part of the machine is very useful enough to hold all the dust and waste ma
 
 
 # DIY PROJECTS
+
+
+
+
+
+
+
+### CleanSweep- the Floor Cleaning Robot!
+CleanSweep is a smartphone controlled robot that cleans your house's floor! The rotating mops on the front of the robot along with a foam roller (used to paint walls, not here) at the back can do the job perfectly. There's also a water pump and water reservoir which can be switched on when required to throw water on the floor and make the mops moist for a proper clean. The foam roller is movable, which means you can lift it when not in use. I've also added speed controls for the driver motors.
+
+The project uses bluetooth communication via an HC-05 bluetooth module to send the commands to the most commonly used microcontroller- Arduino UNO. The robot is powered on a 12V lead acid battery, the ideal voltage for all motors used here.. The driver motor pair are 100rpm ones while for the mops I've used 75rpm plastic ones.
+
+The best part is that the mops used were homemade, from old CDs and rags and they clean just perfectly. 
+The following parts and tools are required for building this project:
+
+### Parts:
+
+2x 100rpm Geared motors
+2x Wheels for motors
+2x 75rpm Plastic geared motors w/ wheels
+1x Arduino UNO
+1x HC-05/06 bluetooth module
+1x L293D motor driver board
+1x Standard servo motor (180 degree rotation)
+1x 12V Sealed lead acid rechargeable battery
+1x 12V Water pump
+2x TIP31C/TIP122 NPN power transistors
+2x Old CDs
+A paint roller w/ shaft
+Wiping cloth/ napkin/ old rags
+A needle and thread
+Vinyl tubing
+Rainbow wire
+Male-male/ female-female/ male-female jumper wires
+Male/female headers
+Perforated board
+Nuts and Screws
+Plywood base
+Paint roller w/ shaft
+A 600ml plastic bottle
+
+### Tools:
+
+Soldering iron w/ solder
+Hot glue gun w/ glue sticks
+Drill
+Rotatory tool
+Pliers
+Wire cutter/stripper
+Paper cutter
+Tape
+Safety equipment while working
+
