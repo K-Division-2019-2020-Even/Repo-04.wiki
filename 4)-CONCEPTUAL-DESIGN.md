@@ -13,6 +13,9 @@
 | 8. | Open and close the lid to remove waste.|
 | 9. | Accept the liquid cleaner from the user into a storage.|
 | 10. | Store the battery or power source.|
-| | |
+| 11.| Convert electrical energy into mechanical energy.|
+| 12.| Recieve the instructions from user.|
+| 13.| Transport/traverse from one place to another.|
+| 14.| Process the information sent by user/respond to user.|
 
 ## 2.2 Function tree.
