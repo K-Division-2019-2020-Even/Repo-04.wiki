@@ -6,14 +6,14 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 | ----- | --- | -- | --- |
 |1.| Should the machine be automatic or manual?| The machine should be semi automatic. |objective.|
 |2.| What should be the size of machine? | Not more than 1feet*1feet | constraint.|
-|3.|what is the budget of the bot |less than Rs.3000 |constraint |
-|4.|will u carry it manually or it should be automatic|it should be automatic|objective|
-|5.|how many hours will you use it in a day |maximum of 3hours per day|objective|
-|6.|whether the bot should run on battery or dc current| It should work on battery|objective|
-|7.|What is the rate of cleaning|It should clean 5ft *5 ft | constraint|
-|8.|what should be the maximum weight of the bot|It should be light weight|objective|
+|3.|what is the budget of the bot ? |less than Rs.3000 |constraint |
+|4.|What should be mode of operation?|it should be automatic.|objective|
+|5.|How many hours will you use it in a day ?|maximum of 3hours per day.|objective|
+|6.|Whether the bot should run on battery or dc current?| It should work on battery.|objective|
+|7.|What is the rate of cleaning ?|It should clean 5ft *5 ft . | constraint|
+|8.|What should be the maximum weight of the bot ?|It should be light weight|objective|
 |9.|Whether the waste should be dispensed automatically?|We are comfortable with both auto and manual|function|
-|10.|when u want the product to be delivered to you?|within a span of 2months|constraint|
+|10.|When u want the product to be delivered to you?|within a span of 2months|constraint|
 # 1.2 Basic Survey and requirements.
 |Sl.no| Observation from surveys| Requirements|
 | ---- | -------------------- | ---------- |
@@ -25,10 +25,9 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 | Sl.no | Objective |
 | ----- |--------|
 |1|semi automatic |
-|2|rechargable |
-|3|light weight and portable |
-|4|trendy and aestathic |
-|5|user friendly |
+|2|light weight and portable |
+|3|trendy and aestathic |
+|4|user friendly |
 
 **_Problem definition version 1.1_:-** Design a semi-automatic floor cleaning machine , which is user friendly ,light weight ,portable,rechargable.And it should be attractive and aesthetic.
 # 1.4 Identify constraints.
@@ -48,9 +47,13 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 | ----- | ------ |
 | 1. | Sweep the floor. |
 | 2. | Mop the floor.|
-| 3.| Indicate the battery level. |
+|3.|store water in the container.|
 | 4.| Store the collected waste. |
 | 5.| Dump the waste.|
+|6.|sprinkling the water.|
+|7.|conversion of electrical energy in to mechanical energy.|
+|8.|opening and closing of storage lid.|
+|9.|casing.|
 
 **_Problem definition version 1.3 :- _** Design a semi-automatic floor cleaning machine , which is light weight and portable.It should be made using battery which should last minimum for 3 hours.
 It should be user friendly and should be completed within the stipulated time and alloted budget.
