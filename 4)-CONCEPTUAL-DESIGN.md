@@ -1,1 +1,18 @@
-# Functions
+## 2.1 Establishing functions.
+### Table 6. List of all identified functions.
+
+| Sl.no | Functions |
+| ------ | --------- |
+| 1. | Initialise bot i.e Machine on/off.|
+| 2. | Sweep the surface.|
+| 3. | Collect dust from surface.|
+| 4. | Store the collected dust.|
+| 5. | Sprinkle the liquid cleaner.|
+| 6. | Store the water in a container.|
+| 7. | Mop the surface.|
+| 8. | Open and close the lid to remove waste.|
+| 9. | Accept the liquid cleaner from the user into a storage.|
+| 10. | Store the battery or power source.|
+| | |
+
+## 2.2 Function tree.
