@@ -3,6 +3,7 @@
 A mall in hubballi is facing a shortage of human labour to clean the floor.They wish to automate this process by installing floor cleaning bots in mall.There is a need to design a bot which helps in maintaining cleanliness in mall.
 
 # 1.1 Question and answer
+###                   Table 1.
 | Sl.no | Question | Answer | Objective/Function/Constraints|
 | ----- | --- | -- | --- |
 |1.| Should the machine be automatic or manual?| The machine should be semi automatic. |objective.|
@@ -16,6 +17,8 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 |9.|Whether the waste should be dispensed automatically?|We are comfortable with semi automatic or manual|function|
 |10.|When u want the product to be delivered to you?|within a span of 2months|constraint|
 # 1.2 Basic Survey and requirements.
+### Table 2.
+
 |Sl.no| Observation from surveys| Requirements|
 | ---- | -------------------- | ---------- |
 |1|materials to be used  |materials should be non-toxic and light weight | 
@@ -23,6 +26,7 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 |3 |quality|should be durable and long lasting |
 |4 |maintainance|should be easily cleanable | 
 # 1.3 Identifying Client's Objectives.
+   ### Table 3. Objectives identified.
 | Sl.no | Objective |
 | ----- |--------|
 |1|Semi automatic |
@@ -32,6 +36,7 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 
 **_Problem definition version 1.1_:-** Design a semi-automatic floor cleaning machine , which is user friendly ,light weight ,portable,rechargable.And it should be attractive and aesthetic.
 # 1.4 Identify constraints.
+ ### Table 4. Identified Constraints.
 | Sl.no | constraints |
 | ----- | ----------- |
 |1|Utilization time of 3 hours|
@@ -44,6 +49,7 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 **_Problem definition version 1.2 :-_** Design a semi-automatic floor cleaning machine , which is user friendly ,light weight ,portable,rechargable.And it should be attractive and aesthetic.It should work for 3 hours and it should be completed within 3months. And it should clean min of 5ft*5ft and should be noiseless. It should not exceed a budget of Rs.3000/-.
 
 # 1.5 Establish Functions
+ ### Table 5. Functions identified.
 | Sl.no | Functions |
 | ----- | ------ |
 | 1. | Sweep the floor. |
