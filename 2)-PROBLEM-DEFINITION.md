@@ -25,20 +25,20 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 # 1.3 Identifying Client's Objectives.
 | Sl.no | Objective |
 | ----- |--------|
-|1|semi automatic |
-|2|light weight and portable |
-|3|trendy and aestathic |
-|4|user friendly |
+|1|Semi automatic |
+|2|Light weight and portable |
+|3|Trendy and esthatic |
+|4|User friendly |
 
 **_Problem definition version 1.1_:-** Design a semi-automatic floor cleaning machine , which is user friendly ,light weight ,portable,rechargable.And it should be attractive and aesthetic.
 # 1.4 Identify constraints.
 | Sl.no | constraints |
 | ----- | ----------- |
-|1|utilization time of 3 hours|
-|2|should be completed in 2months|
-|3|should clean a min area of 5ft*5ft|
-|4|should be less than Rs.3000 |
-|5|should be within a size of 1ft*1ft|
+|1|Utilization time of 3 hours|
+|2|Should be completed in 2months|
+|3|Should clean a min area of 5ft*5ft|
+|4|Should be less than Rs.3000 |
+|5|Should be within a size of 1ft*1ft|
 
 
 **_Problem definition version 1.2 :-_** Design a semi-automatic floor cleaning machine , which is user friendly ,light weight ,portable,rechargable.And it should be attractive and aesthetic.It should work for 3 hours and it should be completed within 3months. And it should clean min of 5ft*5ft and should be noiseless. It should not exceed a budget of Rs.3000/-.
@@ -48,13 +48,13 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 | ----- | ------ |
 | 1. | Sweep the floor. |
 | 2. | Mop the floor.|
-|3.|store water in the container.|
+|3.|Store water in the container.|
 | 4.| Store the collected waste. |
 | 5.| Dump the waste.|
-|6.|sprinkling the water.|
-|7.|conversion of electrical energy in to mechanical energy.|
-|8.|opening and closing of storage lid.|
-|9.|casing.|
+|6.|Dprinkling the water.|
+|7.|Conversion of electrical energy in to mechanical energy.|
+|8.|Opening and closing of storage lid.|
+|9.|Casing.|
 
 **_Problem definition version 1.3 :- _** Design a semi-automatic floor cleaning machine , which is light weight and portable.It should be made using battery which should last minimum for 3 hours.
 It should be user friendly and should be completed within the stipulated time and alloted budget.
