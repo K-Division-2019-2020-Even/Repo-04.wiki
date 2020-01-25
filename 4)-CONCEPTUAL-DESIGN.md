@@ -10,7 +10,7 @@
 | 5. | Sprinkle the liquid cleaner.|
 | 6. | Store the water in a container.|
 | 7. | Mop the surface.|
-| 8. | Open and close the lid to remove waste.|
+| 8. | Open and close the lid to remove the  waste.|
 | 9. | Accept the liquid cleaner from the user into a storage.|
 | 10. | Store the battery or power source.|
 | 11.| Convert electrical energy into mechanical energy.|
