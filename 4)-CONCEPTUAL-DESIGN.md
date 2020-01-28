@@ -17,6 +17,9 @@
 | 12.| Recieve the instructions from user.|
 | 13.| Transport/traverse from one place to another.|
 | 14.| Process the information sent by user/respond to user.|
+| 15.| Indication for start of machine by showing light. |
+|16.| Indication for sweeping by showing light.|
+|17.| Indication for mopping by showing light.|
 
 ## 2.2 Function tree.
 
