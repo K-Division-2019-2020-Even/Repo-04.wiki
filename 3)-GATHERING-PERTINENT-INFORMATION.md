@@ -332,3 +332,9 @@ Connect the board to a pc and program it with the code given below. You can make
 Make sure you set the correct COM port and Board under Tools.
 
 After it's done, replace the Rx and Tx wires. You'll need to remove them everytime you upload the code.
+
+### Reference
+
+1. https://en.wikipedia.org/wiki/Floor_scrubber
+2. https://www.factorycat.com/floor-scrubbers/pilot/rider-floor-scrubbers-PILOT.html
+3. https://en.wikipedia.org/wiki/Robotic_vacuum_cleaner
