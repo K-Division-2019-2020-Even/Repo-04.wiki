@@ -66,7 +66,7 @@
 
 |Sl.no| Objectives | Weights |
 | ---- | --------| --------|
-|1.|  | | |
-|2.| | | |
-|3.| | | |
-|4.| | | |
+|1.| Semi automatic | |
+|2.| Light weight and portable | |
+|3.| Trendy and esthatic| |
+|4.| User friendly | |
