@@ -20,6 +20,7 @@
 | 15.| Indication for start of machine by showing light. |
 |16.| Indication for sweeping by showing light.|
 |17.| Indication for mopping by showing light.|
+|18.| Indicate the obstacle.|
 
 ## 2.2 Function tree.
 
@@ -29,6 +30,18 @@
 
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(68).png?raw=true)
+
+
+## 2.3.1 Subsystems identified.
+
+
+ |Sl.no| Subsystems |
+ |---|---|
+ |1.| Cleaning unit|
+ |2.| Storage unit|
+ |3.| Traversing unit|
+ |4.| Casing unit|
+
 
 ## 2.4 Morphological chart.
 
