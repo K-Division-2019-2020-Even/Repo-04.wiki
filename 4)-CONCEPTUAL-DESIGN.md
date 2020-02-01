@@ -66,7 +66,7 @@
 
 |Sl.no| Objectives | Weights |
 | ---- | --------| --------|
-|1.| User friendly | 9 |
+|1.| Ease of use | 9 |
 |2.| Light weight and portable | 8 |
 |3.| Trendy and aesthetic| 7 |
 |4.| Semi automatic | 6 |
@@ -76,7 +76,7 @@
 
 | Objectives| Concept 1| Concept 2| Concept 3 | concept 4 |
 |----------- | --------| --------- | -------- | --------- |
-| User friendly| | | | |
+| Ease of use| | | | |
 | Light weight and portable| | | | |
 | Trendy and aesthetic| | | | |
 | Semi automatic| | | | |
@@ -90,22 +90,22 @@
 | Concepts | Objectives | Score given | Justification |
 | ----  | ----------- | ----------- | --------------- |
 | Concept 1| | | |
-| | User friendly | | |
+| | Ease of use | | |
 | | Light weight and portable| | |
 | | Trendy and aesthetic| | |
 | | Semi automatic | | |
 | Concept 2|  | | |
-| | User friendly | | |
+| | Ease of use| | |
 | | Light weight and portable| | |
 | | Trendy and aesthetic| | |
 | | Semi automatic | | |
 | Concept 3|  | | |
-| | User friendly | | |
+| | Ease of use | | |
 | | Light weight and portable| | |
 | | Trendy and aesthetic| | |
 | | Semi automatic | | |
 | Concept 4|  | | |
-| | User friendly | | |
+| | Ease of use | | |
 | | Light weight and portable| | |
 | | Trendy and aesthetic| | |
 | | Semi automatic | | |
