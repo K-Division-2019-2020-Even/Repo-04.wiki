@@ -66,7 +66,48 @@
 
 |Sl.no| Objectives | Weights |
 | ---- | --------| --------|
-|1.| Semi automatic | |
-|2.| Light weight and portable | |
-|3.| Trendy and esthatic| |
-|4.| User friendly | |
+|1.| User friendly | 9 |
+|2.| Light weight and portable | 8 |
+|3.| Trendy and aesthetic| 7 |
+|4.| Semi automatic | 6 |
+
+
+### 2.6.2 Pugh chart
+
+| Objectives| Concept 1| Concept 2| Concept 3 | concept 4 |
+|----------- | --------| --------- | -------- | --------- |
+| User friendly| | | | |
+| Light weight and portable| | | | |
+| Trendy and aesthetic| | | | |
+| Semi automatic| | | | |
+| + Score | | | | |
+| - Score | | | | |
+| TOTAL | | | | |
+
+
+### 2.6.3 Jstification
+
+| Concepts | Objectives | Score given | Justification |
+| ----  | ----------- | ----------- | --------------- |
+| Concept 1| | | |
+| | User friendly | | |
+| | Light weight and portable| | |
+| | Trendy and aesthetic| | |
+| | Semi automatic | | |
+| Concept 2|  | | |
+| | User friendly | | |
+| | Light weight and portable| | |
+| | Trendy and aesthetic| | |
+| | Semi automatic | | |
+| Concept 3|  | | |
+| | User friendly | | |
+| | Light weight and portable| | |
+| | Trendy and aesthetic| | |
+| | Semi automatic | | |
+| Concept 4|  | | |
+| | User friendly | | |
+| | Light weight and portable| | |
+| | Trendy and aesthetic| | |
+| | Semi automatic | | |
+
+### 2.6.4 Selected design
