@@ -84,7 +84,7 @@
 | TOTAL | | | | |
 
 
-### 2.6.3 Jstification
+### 2.6.3 Justification
 
 | Concepts | Objectives | Score given | Justification |
 | ----  | ----------- | ----------- | --------------- |
