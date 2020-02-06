@@ -82,13 +82,13 @@
 
 | Objectives| Concept 1| Concept 2| Concept 3 | concept 4 |
 |----------- | --------| --------- | -------- | --------- |
-| Ease of use| | | | |
-| Light weight and portable| | | | |
-| Trendy and aesthetic| | | | |
-| Semi automatic| | | | |
-| + Score | | | | |
-| - Score | | | | |
-| TOTAL | | | | |
+| Ease of use| ++|+ |Datum |0 |
+| Light weight and portable| +| +|Datum |- |
+| Trendy and aesthetic| +| +| Datum|+ |
+| Semi automatic| 0| 0|Datum |++ |
+| + Score | 33| 24|0 | 19|
+| - Score | 0| 0|0 | -6|
+| TOTAL | 33| 24| 0| 13|
 
 
 ### 2.6.3 Justification
@@ -96,24 +96,25 @@
 | Concepts | Objectives | Score given | Justification |
 | ----  | ----------- | ----------- | --------------- |
 | Concept 1| | | |
-| | Ease of use | | |
-| | Light weight and portable| | |
-| | Trendy and aesthetic| | |
-| | Semi automatic | | |
+| | Ease of use |18 |due to use of vacuum cleaning and collection of waste becomes easy. |
+| | Light weight and portable| 8|Because of usage of light and less components and extra brushes are replaced with vaucum |
+| | Trendy and aesthetic|7 | because of modified output.|
+| | Semi automatic | 0|Because both datum and this  are controlled same way. |
 | Concept 2|  | | |
-| | Ease of use| | |
-| | Light weight and portable| | |
-| | Trendy and aesthetic| | |
-| | Semi automatic | | |
+| | Ease of use| 9|Due to addition of extra brushes and panel to collect waste |
+| | Light weight and portable| 8|Because of reduced components |
+| | Trendy and aesthetic| 7|Because of handling style and notifications is better  |
+| | Semi automatic | 0|Because both datum and this  are controlled same way. |
 | Concept 3|  | | |
-| | Ease of use | | |
-| | Light weight and portable| | |
-| | Trendy and aesthetic| | |
-| | Semi automatic | | |
+| | Ease of use | 0| datum|
+| | Light weight and portable|0 |datum |
+| | Trendy and aesthetic|0 | datum|
+| | Semi automatic |0 | datum|
 | Concept 4|  | | |
-| | Ease of use | | |
-| | Light weight and portable| | |
+| | Ease of use |0 | Because both datum and this  are used in same way.|
+| | Light weight and portable| -6|Because  |
 | | Trendy and aesthetic| | |
 | | Semi automatic | | |
 
 ### 2.6.4 Selected design
+
