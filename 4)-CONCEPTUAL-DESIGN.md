@@ -53,6 +53,8 @@
 
 ### 2.5.1 Concept 1
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200206_173629.jpg?raw=true)
+
 ### 2.5.2 Concept 2
 
 ### 2.5.3 Concept 3
