@@ -113,9 +113,9 @@
 | | Semi automatic |0 | datum|
 | Concept 4|  | | |
 | | Ease of use |0 | Because both datum and this  are used in same way.|
-| | Light weight and portable| -6|Because  |
-| | Trendy and aesthetic| | |
-| | Semi automatic | | |
+| | Light weight and portable| -6|Because of large size  |
+| | Trendy and aesthetic|7 |it looks like a modern bot truck |
+| | Semi automatic |12 |compared to others designs it is more semi automatic |
 
 ### 2.6.4 Selected design
 
