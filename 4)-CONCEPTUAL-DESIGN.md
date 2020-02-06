@@ -57,9 +57,13 @@
 
 ### 2.5.2 Concept 2
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200206_174014.jpg?raw=true)
+
 ### 2.5.3 Concept 3
 
+
 ### 2.5.4 Concept 4
+
 
 ## 2.6 Concept selection
 
