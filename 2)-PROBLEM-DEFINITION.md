@@ -58,9 +58,8 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 | 4.| Store the collected waste. |
 | 5.| Indicate machine on\off.|
 |6.|Sprinkling the water.|
-|7.|Conversion of electrical energy in to mechanical energy.|
-|8.|Opening and closing of storage lid.|
-|9.|Casing.|
+|7.|Opening and closing of storage lid.|
+|8.|Casing.|
 
 **_Problem definition version 1.3 :- _** Design a semi-automatic floor cleaning machine , which is light weight and portable.It should be made using battery which should last minimum for 3 hours.
 It should be user friendly and should be completed within the stipulated time and alloted budget.
