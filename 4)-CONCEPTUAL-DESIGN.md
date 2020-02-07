@@ -3,7 +3,7 @@
 
 | Sl.no  | Functions |
 | ------ | --------- |
-| 1. | Initialise bot i.e Machine on/off.|
+| 1. | Machine on/off.|
 | 2. | Sweep the surface.|
 | 3. | Collect dust from surface.|
 | 4. | Store the collected dust.|
