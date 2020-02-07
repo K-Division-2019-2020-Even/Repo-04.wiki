@@ -102,7 +102,7 @@
 | | Trendy and aesthetic|7 | Because of modified output for notification ie lcd display.It adds new look to bot.|
 | | Semi automatic | 0|Because both datum and this  are controlled same way using bluetooth module. |
 | Concept 2|  | | |
-| | Ease of use| 9|Due to addition of extra brushes and panel to collect waste makes the operation lenghty . |
+| | Ease of use| 9|Due to addition of extra brushes and panel to collect waste makes the operation easy . |
 | | Light weight and portable| 8|Because of reduced components like storage of waste is simple. |
 | | Trendy and aesthetic| 7|Because of handling style and notifications is better  |
 | | Semi automatic | 0|Because both datum and this  are controlled same way by using bluetooth module. |
