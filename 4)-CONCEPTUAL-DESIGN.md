@@ -50,11 +50,11 @@
 
 ### 2.5.1 Concept 1
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200207_195647.jpg?raw=true)
 
 ### 2.5.2 Concept 2
 
-![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200206_174014.jpg?raw=true)
-
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200207_191631.jpg?raw=true)
 ### 2.5.3 Concept 3
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200206_173730.jpg?raw=true)
