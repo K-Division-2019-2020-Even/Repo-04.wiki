@@ -7,19 +7,18 @@
 | 2. | Sweep the surface.|
 | 3. | Collect dust from surface.|
 | 4. | Store the collected dust.|
-| 5. | Sprinkle the liquid cleaner.|
-| 6. | Store the water in a container.|
-| 7. | Mop the surface.|
-| 8. | Open and close the lid to remove the  waste.|
-| 9. | Accept the liquid cleaner from the user into a storage.|
-| 10. | Store the battery.|
-| 11.| Recieve the instructions from user.|
-| 12.| Transport/traverse from one place to another.|
-| 13.| Process the information sent by user/respond to user.|
-| 14.| Indication for start of machine by showing light. |
-|15| Indication for sweeping by showing light.|
-|16.| Indication for mopping by showing light.|
-|17.| Indicate the obstacle.|
+| 5. | Store the water and  liquid cleaner in a container.|
+| 6. | Mop the surface.|
+| 7. | Open and close the lid to remove the  waste.|
+| 8. | Accept the liquid cleaner from the user into a storage.|
+| 09. | Store the battery.|
+| 10.| Recieve the instructions from user.|
+| 11.| Transport/traverse from one place to another.|
+| 12.| Process the information sent by user/respond to user.|
+| 13.| Indication for start of machine by showing light. |
+|14 Indication for sweeping by showing light.|
+|15.| Indication for mopping by showing light.|
+|16.| Indicate the obstacle.|
 
 ## 2.2 Function tree.
 
