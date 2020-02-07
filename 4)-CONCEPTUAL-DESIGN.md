@@ -16,7 +16,7 @@
 | 11.| Transport/traverse from one place to another.|
 | 12.| Process the information sent by user/respond to user.|
 | 13.| Indication for start of machine by showing light. |
-|14 Indication for sweeping by showing light.|
+|14 |Indication for sweeping by showing light.|
 |15.| Indication for mopping by showing light.|
 |16.| Indicate the obstacle.|
 
