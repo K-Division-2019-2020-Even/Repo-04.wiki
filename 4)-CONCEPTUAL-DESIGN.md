@@ -1,7 +1,7 @@
 ## 2.1 Establishing functions.
 ### Table 6. List of all identified functions.
 
-| Sl.no | Functions |
+| Sl.no  | Functions |
 | ------ | --------- |
 | 1. | Initialise bot i.e Machine on/off.|
 | 2. | Sweep the surface.|
@@ -51,7 +51,6 @@
 
 ### 2.5.1 Concept 1
 
-![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200206_173629.jpg?raw=true)
 
 ### 2.5.2 Concept 2
 
@@ -117,4 +116,3 @@
 
 ### 2.6.4 Selected design
 
-![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200206_173629.jpg?raw=true)
