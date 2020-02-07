@@ -57,7 +57,7 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 |3.|Store water in the container.|
 | 4.| Store the collected waste. |
 | 5.| Dump the waste.|
-|6.|Dprinkling the water.|
+|6.|.Sprinkling the water.|
 |7.|Conversion of electrical energy in to mechanical energy.|
 |8.|Opening and closing of storage lid.|
 |9.|Casing.|
