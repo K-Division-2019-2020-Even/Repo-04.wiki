@@ -12,15 +12,14 @@
 | 7. | Mop the surface.|
 | 8. | Open and close the lid to remove the  waste.|
 | 9. | Accept the liquid cleaner from the user into a storage.|
-| 10. | Store the battery or power source.|
-| 11.| Convert electrical energy into mechanical energy.|
-| 12.| Recieve the instructions from user.|
-| 13.| Transport/traverse from one place to another.|
-| 14.| Process the information sent by user/respond to user.|
-| 15.| Indication for start of machine by showing light. |
-|16.| Indication for sweeping by showing light.|
-|17.| Indication for mopping by showing light.|
-|18.| Indicate the obstacle.|
+| 10. | Store the battery.|
+| 11.| Recieve the instructions from user.|
+| 12.| Transport/traverse from one place to another.|
+| 13.| Process the information sent by user/respond to user.|
+| 14.| Indication for start of machine by showing light. |
+|15| Indication for sweeping by showing light.|
+|16.| Indication for mopping by showing light.|
+|17.| Indicate the obstacle.|
 
 ## 2.2 Function tree.
 
