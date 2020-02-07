@@ -99,23 +99,23 @@
 | Concept 1| | | |
 | | Ease of use |18 |due to use of vacuum cleaning and collection of waste becomes easy. |
 | | Light weight and portable| 8|Because of usage of light and less components and extra brushes are replaced with vaucum |
-| | Trendy and aesthetic|7 | because of modified output.|
-| | Semi automatic | 0|Because both datum and this  are controlled same way. |
+| | Trendy and aesthetic|7 | Because of modified output for notification ie lcd display.It adds new look to bot.|
+| | Semi automatic | 0|Because both datum and this  are controlled same way using bluetooth module. |
 | Concept 2|  | | |
-| | Ease of use| 9|Due to addition of extra brushes and panel to collect waste |
-| | Light weight and portable| 8|Because of reduced components |
+| | Ease of use| 9|Due to addition of extra brushes and panel to collect waste makes the operation lenghty . |
+| | Light weight and portable| 8|Because of reduced components like storage of waste is simple. |
 | | Trendy and aesthetic| 7|Because of handling style and notifications is better  |
-| | Semi automatic | 0|Because both datum and this  are controlled same way. |
+| | Semi automatic | 0|Because both datum and this  are controlled same way by using bluetooth module. |
 | Concept 3|  | | |
 | | Ease of use | 0| datum|
 | | Light weight and portable|0 |datum |
 | | Trendy and aesthetic|0 | datum|
 | | Semi automatic |0 | datum|
 | Concept 4|  | | |
-| | Ease of use |0 | Because both datum and this  are used in same way.|
-| | Light weight and portable| -6|Because of large size  |
+| | Ease of use |0| Because both datum and this  are used in same way using conveyer belt mechanisms.|
+| | Light weight and portable| -6|Because of large size and bulk arrangement of the things.   |
 | | Trendy and aesthetic|7 |it looks like a modern bot truck |
-| | Semi automatic |12 |compared to others designs it is more semi automatic |
+| | Semi automatic |12 |compared to others designs it is more semi automatic ie mechanical components are more and required observation for water sprinkling . |
 
 ### 2.6.4 Selected design
 
