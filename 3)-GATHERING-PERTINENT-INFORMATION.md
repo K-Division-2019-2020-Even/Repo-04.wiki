@@ -33,8 +33,7 @@ Handheld floor cleaning machine are popular bot because of their simple design a
 .  [2] 
 ![Fig.1 Hand held floor cleaning machine](https://imgaz.staticbg.com/thumb/large/oaupload/ser1/banggood/images/A3/8C/db0a4573-3136-42c1-ae71-a40b54066de9.jpg)
 
-
-                                       fig 1. hand held floor cleaning machine
+                   
 ###  Components
 1. Control Handle:-
 
