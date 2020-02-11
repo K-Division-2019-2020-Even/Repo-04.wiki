@@ -115,4 +115,4 @@
 
 ### 2.6.4 Selected design
 
-![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200207_195647.jpg?raw=true)
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/IMG_20200211_092323.jpg?raw=true)
