@@ -13,10 +13,11 @@
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(102).png?raw=true)
 
+## Flow chart.
 
 # Bill of materials (BOM).
 
-|Sl.no|Part Name|	Material with which part is made up of|	Description about part	Quantity Required|
+|Sl.no |Part Name| Material with which part is made up of  | Description about part Quantity Required|
 | -----|-------- | -------------------------------------------- | ---------------------------------------|
 |1.| IR sensor| |  |
 |2.| DC motor||  |
