@@ -5,8 +5,13 @@
 ## Subsystem 2.
 
 ## Subsystem 3.
+### Casing.
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(100).png?raw=true)
+
+## Circuit diagram.
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(102).png?raw=true)
 
 
 # Bill of materials (BOM).
