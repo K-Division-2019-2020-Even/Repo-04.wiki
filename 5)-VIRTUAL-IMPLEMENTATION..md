@@ -17,15 +17,17 @@
 
 # Bill of materials (BOM).
 
-|Sl.no |Part Name| Material with which part is made up of  | Description about part Quantity Required|
-| -----|-------- | -------------------------------------------- | ---------------------------------------|
-|1.| IR sensor| |  |
-|2.| DC motor||  |
-|3.| DC pump| |  |
-|4.| Rollers| |  |
-|5.| Vacuum suction| |  |
-|6.| Wheels| |  |
-|7.| Arduino(controlling unit)| |  |
-|8.| Acrylic shets | |  |
-|9.| Battery| |  |
-|10.| |	 |  |
+|Sl.no |Part Name| Material with which part is made up of  | Description about part| Quantity Required|
+| -----|-------- | -------------------------------------------- | -----------------|----------------------|
+|1.| IR sensor| |  | 1 |
+|2.| DC motor||  | 4|
+|3.| DC pump| |  | 1|
+|4.| Rollers| |  | 1|
+|5.| Vacuum suction| |  | 1|
+|6.| Wheels| |  | 4|
+|7.| Arduino(controlling unit)| |  | 1|
+|8.| Acrylic shets | | 2 peice of height 5 cm and lenght 30cm  2 piece of height 5 cm and lenght 25 cm and 30*25 cm^2 flat sheet.| 5|
+|9.| Battery| |  | 1|
+|10.| L clamp|	 |  |1 |
+|11.| sleves|| | 3|
+|12.| | | | |
