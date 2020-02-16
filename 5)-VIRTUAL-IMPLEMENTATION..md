@@ -17,17 +17,19 @@
 
 # Bill of materials (BOM).
 
-|Sl.no |Part Name| Material with which part is made up of  | Description about part| Quantity Required|
+|Sl.no |Part Name| Material with which part is made up of  |Specifications of the part| Quantity Required|
 | -----|-------- | -------------------------------------------- | -----------------|----------------------|
 |1.| IR sensor| |  | 1 |
 |2.| DC motor||  | 4|
 |3.| DC pump| |  | 1|
-|4.| Rollers| |  | 1|
-|5.| Vacuum suction| |  | 1|
+|4.| Rollers|sponge |27cm*6cm  | 1|
+|5.| vaccum fan|plastic |  | 1|
 |6.| Wheels| |  | 4|
 |7.| Arduino(controlling unit)| |  | 1|
 |8.| Acrylic shets | | 2 peice of height 5 cm and lenght 30cm  2 piece of height 5 cm and lenght 25 cm and 30*25 cm^2 flat sheet.| 5|
 |9.| Battery| |  | 1|
 |10.| L clamp|	 |  |1 |
 |11.| sleves|| | 3|
-|12.| | | | |
+|12.|dust collector |plastic| |1|
+|13.|water storage container|plastic| |1|
+|14.|vaccum section|acrylic|1|
