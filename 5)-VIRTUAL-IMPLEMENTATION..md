@@ -23,6 +23,11 @@
 
 ## Flow chart.
 
+![flowchart](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(19).png?raw=true)
+
+
+
+
 # Bill of materials (BOM).
 
 |Sl.no |Part Name| Material with which part is made up of  |Specifications of the part| Quantity Required|
