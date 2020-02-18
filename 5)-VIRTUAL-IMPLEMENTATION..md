@@ -47,3 +47,7 @@
 |13.|water storage container|plastic|5cm*3cm |1|
 |14.|vaccum section|acrylic||1|
 |15|Frame|Alluminium channel| |1|
+|16.|L-clamps |acrylic| 0.7cm*0.5cm |25|
+|17.|Pipe|plastic|Of diameter 5cm | 1|
+|18.|Nut|Small size| |20|
+|19.|Bolt|small size | 20|
