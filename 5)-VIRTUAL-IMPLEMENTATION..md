@@ -32,7 +32,7 @@
 
 |Sl.no |Part Name| Material with which part is made up of  |Specifications of the part| Quantity Required|
 | -----|-------- | -------------------------------------------- | -----------------|----------------------|
-|1.| IR sensor| |  | 1 |
+|1.| IR sensor| | able to detect obstacle within 30cm | 1 |
 |2.| DC motor| | 9v 9000rpm | 4|
 |3.| DC pump| |12v dc  | 1|
 |4.| Rollers|sponge |27cm*6cm  | 1|
