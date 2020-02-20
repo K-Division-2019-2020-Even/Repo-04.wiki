@@ -8,6 +8,7 @@
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(104).png?raw=true)
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(110).png?raw=true)
 
 ## Subsystem 2.
 
@@ -27,6 +28,12 @@
 
 ![flowchart1](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(18).png?raw=true)
 
+## Final assembly.
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(108).png?raw=true)
+
+## Inner view of machine
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(112).png?raw=true)
 
 # Bill of materials (BOM).
 
@@ -50,4 +57,4 @@
 |16.|L-clamps |acrylic| 0.7cm*0.5cm |25|
 |17.|Pipe|plastic|Of diameter 5cm | 1|
 |18.|Nut|Small size| |20|
-|19.|Bolt|small size | 20|
+|19.|Bolt|small size | |20|
