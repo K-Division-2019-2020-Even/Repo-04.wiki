@@ -18,6 +18,8 @@
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(100).png?raw=true)
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(115).png?raw=true)
+
 ## Circuit diagram.
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(102).png?raw=true)
