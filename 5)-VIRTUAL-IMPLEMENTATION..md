@@ -70,3 +70,18 @@
 |17.|Pipe|plastic|Of diameter 5cm | 1||
 |18.|Nut|Small size| |20||
 |19.|Bolt|small size | |20||
+ 
+
+
+
+
+
+
+ #Functions and Descriptions
+
+
+ |sl.no |Functions |description|
+  |_ _ _ _ _ _ _| _ _ _ _ _ _ _ _ _ _|_ _ _ _ _ _ _ |
+  |1|
+
+  
