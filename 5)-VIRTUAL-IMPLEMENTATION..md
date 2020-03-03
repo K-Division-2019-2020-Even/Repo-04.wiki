@@ -80,7 +80,7 @@
  #Functions and Descriptions
 
 
-   |sl.no |Functions |description|
+   |sl.no |Functions |specifications|
    |----------|--------------|---------|
    |1.|Machine on/off|with the help of press button or through the App|
    |2.|obstacle detection| with the help of IR sensors|
