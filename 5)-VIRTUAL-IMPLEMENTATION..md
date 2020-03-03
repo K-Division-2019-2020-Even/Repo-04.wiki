@@ -36,7 +36,7 @@
 ![flowchart1](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(18).png?raw=true)
 
 ## Final assembly.
-![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(111).png?raw=true)
+![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(122).png?raw=true)
 
 ## Final circuit diagram.
 
