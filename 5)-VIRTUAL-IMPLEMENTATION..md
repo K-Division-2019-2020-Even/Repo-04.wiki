@@ -89,3 +89,51 @@
    |5.|LED indication| used to indicate whether the system is on/off|
    |6.|sprinkling the water| using the Dc water pump|
    |7.|Mopping the surface| with the help of rollers and wiper|
+
+# Battery sizing and motor sizing
+MOTOR SIZING
+Battery :590 grams
+
+Arduino board :35 grams
+
+IR sensor :8 grams
+
+Bread board :35 grams
+
+Body(chassis) :1000 grams
+
+DC motor :200 grams
+
+Dust collector :100 gms
+
+Water storage : 100 gms
+
+Total Approximate weight= 2125 grams
+
+Force=m*weight
+
+let m be the co-efficient of friction
+
+Force=0.5*2125
+
+= 1.0625 kg
+
+Torque=force*radius
+
+=1.0625*5 =5.3125 kg/cm
+
+FOS=1.5
+
+THEREFORE
+
+TORQUE=1.5*5.3125= 7.9685 kg/cm
+Rounding off to 8 kg/cm
+
+AS PER ABOVE CALCULATIONS WE REQUIRE DC MOTORS OF 15rpm.
+
+BATTERY SIZING
+=0.3*3*4
+=3.6Ah =12V
+
+AS PER ABOVE CALCULATIONS WE REQUIRE BATTERY OF 12 Volts..
+
