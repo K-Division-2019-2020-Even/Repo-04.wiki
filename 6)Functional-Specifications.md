@@ -1,5 +1,5 @@
- ###  Functional specification 
-|Function |specification|
+ ###  Functional Specifications
+|Function |Specification|
 |--------|---------|
 |IR Sensor|it detects whether any obstacle is within the range of 0 - 1m.|
 |On/Off indication|Glows an LED if bot is on.|
