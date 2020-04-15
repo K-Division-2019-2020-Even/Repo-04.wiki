@@ -72,24 +72,6 @@
 |19.|Bolt|small size | |20||
  
 
-
-
-
-
-
- #Functions and Descriptions
-
-
-   |sl.no |Functions |specifications|
-   |----------|--------------|---------|
-   |1.|Machine on/off|with the help of press button or through the App|
-   |2.|obstacle detection| with the help of IR sensors|
-   |3.|sweep the surface|with the help of vaccum suction|
-   |4.|traversing of the bot| with the help of motor and wheel  based on user input|
-   |5.|LED indication| used to indicate whether the system is on/off|
-   |6.|sprinkling the water| using the Dc water pump|
-   |7.|Mopping the surface| with the help of rollers and wiper|
-
 # Battery sizing and motor sizing
 MOTOR SIZING
 Battery :590 grams
