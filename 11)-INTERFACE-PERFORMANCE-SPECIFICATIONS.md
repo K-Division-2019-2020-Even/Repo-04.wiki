@@ -58,7 +58,6 @@
 |Cleaning unit|storage unit|traversing unit|casing unit|user interface unit|
 |-------------|------------|---------------|------------|------------------|
 |Material interaction| specifications:     |        |       |    |    
-                        1:
 |Data interaction|  ✓  |  ✓   |     |   ✓ |
 |spatial interaction|    |  |    |     |
 
