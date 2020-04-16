@@ -1,1 +1,0 @@
-![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/pump.jpg)
