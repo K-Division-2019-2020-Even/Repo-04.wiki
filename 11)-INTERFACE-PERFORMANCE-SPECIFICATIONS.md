@@ -1,6 +1,6 @@
 # Interface performance specifications
 ## Subsystems Identified
-|slno|subsystems|
+|sl no|subsystems|
 |-----|----------|
 |1|Cleaning unit|
 |2|Storage unit|
@@ -25,7 +25,7 @@
 |-------------|------------|---------------|------------|------------------|
 |   ✓ |material interaction  |      |  ✓   |          |
 |  ✓  |Data interaction      |           |    |    |  ✓  |
-|    |Spatial interactio   |          |           |          |
+|    |Spatial interaction   |          |           |          |
 
 
 
