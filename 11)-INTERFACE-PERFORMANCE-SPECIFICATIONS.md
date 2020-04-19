@@ -12,55 +12,6 @@
 
 
 
-|Cleaning unit|storage unit|traversing unit|casing unit|user interface unit|
-|-------------|------------|---------------|------------|------------------|
-|Material interaction|   ✓  |     ✓   |       |    |    
-|Data interaction|  ✓  |  ✓   |     |   ✓ |
-|spatial interaction|    |  |    |     |
-
-
-
-
-|Cleaning unit|storage unit|traversing unit|casing unit|user interface unit|
-|-------------|------------|---------------|------------|------------------|
-|   ✓ |material interaction  |      |  ✓   |          |
-|  ✓  |Data interaction      |           |    |    |  ✓  |
-|    |Spatial interaction   |          |           |          |
-
-
-
-
-|Cleaning unit|storage unit|traversing unit|casing unit|user interface unit|
-|-------------|------------|---------------|------------|------------------|
-|    |      |          material interaction     |  ✓   |          |
-|  ✓  |    |      Data interaction       |    |    |  ✓  |
-|    |   |      Spatial interaction    |           |          |
-
-
-
-|Cleaning unit|storage unit|traversing unit|casing unit|user interface unit|
-|-------------|------------|---------------|------------|------------------|
-|   ✓ | ✓ |               |    material interaction |          |
-|    |  |      ✓     |   Data interaction     |  ✓ |    
-|    |  |          |        Spatial interaction   |          
-
-
-
-
-|Cleaning unit|storage unit|traversing unit|casing unit|user interface unit|
-|-------------|------------|---------------|------------|------------------|
-|    |  |               |     |  Material Interaction  |
-|   ✓ |  |   ✓        |     |    Data Interaction|
-|    |  |          |        |     Spatial interaction        |
-
-
-
-|Cleaning unit|storage unit|traversing unit|casing unit|user interface unit|
-|-------------|------------|---------------|------------|------------------|
-|Material interaction| specifications:     |        |       |    |    
-|Data interaction|  ✓  |  ✓   |     |   ✓ |
-|spatial interaction|    |  |    |     |
-
 
 
 
