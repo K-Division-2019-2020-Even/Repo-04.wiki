@@ -39,9 +39,6 @@
 ## Final circuit diagram.
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(24).png?raw=true)
 
-![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(120).png?raw=true)
-
-
 ## Inner view of machine
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%20(112).png?raw=true)
