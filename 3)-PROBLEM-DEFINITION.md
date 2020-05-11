@@ -62,7 +62,7 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 |8.|Casing.|
 
 **_Problem definition version 1.3 :- _** Design a semi-automatic floor cleaning machine , which is light weight and portable.It should be made using battery which should last minimum for 3 hours.
-It should be user friendly and should be completed within the stipulated time and alloted budget.
+It should be user friendly and should be completed within the stipulated time and within 3000/-.
 It should clean a room of minimum size 5 ft*5 ft.
 Then it should be rechargeable and should look trendy and aesthetic.
 Even it should indicate the battery level and store the collected waste. 
