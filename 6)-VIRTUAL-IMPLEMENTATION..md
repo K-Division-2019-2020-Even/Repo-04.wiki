@@ -56,7 +56,7 @@
 |5.| vaccum fan|plastic |  | 1||
 |6.| Wheels|plastic|diameter 6cm | 4||
 |7.| Arduino(controlling unit)| |mega 2560  | 1||
-|8.| Acrylic shets | | 2 peice of height 5 cm and lenght 30cm  2 piece of height 5 cm and lenght 25 cm and 30*25 cm^2 flat sheet.| 5| cutting\bending|
+|8.| Top and bottom face. |Acrylic | 2 peice of height 5 cm and lenght 30cm  2 piece of height 5 cm and lenght 25 cm and 30*25 cm^2 flat sheet.| 5| cutting\bending|
 |9.| Battery| | 9v or 12 volts | 1||
 |10.| L clamp|steel| 0.7cm*0.5cm |1 ||
 |11.| sleeves|| | 3|cutting\bending|
