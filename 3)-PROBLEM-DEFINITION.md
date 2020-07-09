@@ -64,4 +64,4 @@ A mall in hubballi is facing a shortage of human labour to clean the floor.They 
 It should be user friendly and should be completed within the stipulated time and within 3000/-.
 It should clean a room of minimum size 5 ft*5 ft.
 Then it should be rechargeable and should look trendy and aesthetic.
-Even it should indicate the battery level and store the collected waste. 
+Even store the collected waste. 
